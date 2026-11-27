@@ -1,0 +1,13 @@
+import numpy as np
+from matplotlib import pyplot as plt
+import os
+
+path = r"C:\Users\ecg.dat"
+
+# path points to a binary file with a header. Try to extract the hexa
+values of the header
+with open(path, 'rb') as f:
+header = f.read()
+header = np.frombuffer(header, dtype=np.int16)
+plt.plot(header)
+plt.show()
