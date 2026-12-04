@@ -1,0 +1,113 @@
+ECG quality concerns
+
+Participant 1
+
+p1_s4_a.txt large noise burst at the end from 29 to 30 s
+p1_s4_b.txt quite noisy with some weird spikes from 7 to 9 s and 15 to 19 s
+p1_s5_a.txt some noise and positive spikes from 6 to 10 s
+
+Participant 2
+
+p2_s1_a.txt missing recording
+p2_s1_b.txt missing recording
+p2_s1_c.txt missing recording
+p2_s2_b.txt more noise towards the end from 24 to 30 s
+p2_s2_c.txt noise burst from 26 to 30 s
+p2_s3_a.txt smaller QRS peaks from 7 to 9 s
+p2_s4_a.txt noisy section from 1 to 4 s
+p2_s4_b.txt large fluctuations at the beginning from 0 to 3 s
+p2_s5_a.txt weird spikes and changing QRS amplitude
+p2_s5_b.txt very noisy with large spikes from 0 to 6 s
+p2_s6_c.txt some positive spikes around 6 s
+
+Participant 3
+
+p3_s1_c.txt signal polarity is reversed compared to trials a and b
+p3_s2_a.txt QRS amplitude changes quite a lot
+p3_s2_b.txt QRS amplitude changes quite a lot
+p3_s4_b.txt large spike followed by a very noisy section from 18 to 30 s
+p3_s5_b.txt noise at the very beginning from 0 to 1 s
+
+Participant 4
+
+p4_s3_a.txt noisy sections and changing QRS amplitudes from 11 to 15 s and 21 to 29 s
+p4_s4_b.txt large positive spike around 11 s
+p4_s4_c.txt quite noisy and QRS peaks are harder to see from 10 to 30 s
+p4_s5_a.txt weird positive spikes from 22 to 26 s
+p4_s5_b.txt more noise and some random spikes
+p4_s5_c.txt large fluctuations and weird spikes from 10 to 16 s and 23 to 30 s
+p4_s6_a.txt changing QRS amplitude and some noise from 8 to 15 s
+p4_s6_b.txt quite noisy at the beginning from 0 to 8 s
+
+Overall the QRS peaks are quite small for this participant
+
+Participant 5
+
+p5_s1_b.txt more noise at the beginning from 0 to 5 s
+p5_s2_a.txt noisy section from 9 to 13 s
+p5_s2_b.txt very noisy with weird spikes from 0 to 6 s
+p5_s2_c.txt noisy section from 15 to 19 s
+p5_s4_a.txt changing QRS amplitude and noise from 0 to 12 s
+p5_s4_b.txt changing QRS amplitude and more noise from 13 to 30 s
+p5_s5_a.txt quite a large noise burst from 7 to 11 s
+p5_s5_b.txt very noisy at the end and QRS peaks are harder to see from 26 to 30 s
+p5_s5_c.txt some positive spikes around 13 s and 24 s
+
+Participant 6
+
+p6_s1_b.txt more noise and changing QRS amplitude from 19 to 25 s
+p6_s4_b.txt large positive spike at the end from 28 to 30 s
+p6_s5_b.txt very noisy recording with multiple large spikes from 0 to 3 s and 8 to 10 s and 17 to 20 s and 24 to 27 s
+p6_s6_a.txt some positive spikes from 5 to 9 s
+
+Participant 7
+
+p7_s2_a.txt extremely large positive spike at the end from 29 to 30 s
+p7_s3_a.txt changing QRS amplitude and more noise from 20 to 28 s
+p7_s3_c.txt smaller QRS peaks from 19 to 22 s
+p7_s5_a.txt more background noise from 0 to 10 s
+p7_s6_a.txt weird fluctuations and noise from 0 to 5 s and 27 to 30 s
+p7_s6_b.txt large positive spike around 1 s
+
+Overall the QRS peaks are quite small except for sound s4
+
+Participant 8
+
+p8_s1_a.txt small QRS peaks with changing amplitude
+p8_s1_b.txt large negative spike followed by a positive spike around 21 s
+p8_s1_c.txt weird positive spikes and small QRS peaks
+p8_s2_a.txt changing QRS amplitude and some random spikes
+p8_s2_c.txt several smaller QRS peaks in a row from 14 to 17 s
+p8_s3_a.txt some positive spikes around 10 s and 18 s
+p8_s6_c.txt large spike at the beginning from 0 to 1 s and smaller QRS peaks from 8 to 11 s
+
+Overall the QRS peaks are much smaller for sounds s1 to s3 compared to sounds s4 to s6
+
+Participant 9
+
+p9_s2_a.txt changing QRS amplitude and some noise from 8 to 12 s and 14 to 19 s
+p9_s5_a.txt smaller QRS peaks from 9 to 12 s
+p9_s5_b.txt QRS amplitude changes quite a lot throughout the recording
+p9_s5_c.txt changing QRS amplitude from 9 to 12 s and a positive spike around 16 s
+
+All times are approximate and based on looking at the raw ECG plots
+
+Need to check these recordings again after filtering before deciding if any of them should be excluded
+
+
+GENERAL CONCERNS
+
+Baseline wander
+High frequency noise
+Possible muscle artifacts
+Possible motion artifacts
+Large impulsive spikes
+Variable QRS amplitudes
+Low QRS amplitudes
+Inconsistent ECG polarity
+Recording boundary artifacts
+Missing p2 s1 recordings
+Unconfirmed recording continuity
+Unconfirmed amplitude units
+Potential 50 Hz power line interference
+
