@@ -1,0 +1,6 @@
+Relatively "clean" ECG (this doesn't mean it's perfect just okay)
+Baseline wander
+High-frequency noise
+Localized noise bursts
+Impulsive artifacts
+Missing recording
